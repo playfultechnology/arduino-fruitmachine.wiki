@@ -21,6 +21,7 @@ However, some caution needs to be exercised:
 * Lamps may either be wired in "sink" configuration (as above, where all lamps share a common 12V source, but individually grounded), or in "source" configuration (where all lamps share a common GND, but their anodes are individually switched to 12V, as below.
 ![Starpoint Cable Harness - Source](https://raw.githubusercontent.com/playfultechnology/arduino-fruitmachine/master/Manuals/ReelMechCableHarness_Source.jpg)
 * Sometimes even though the wiring at the mech may follow the convention above, a cable harness is then attached which remaps wires to different colours/positions....
+
 | | | |
 | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/playfultechnology/arduino-fruitmachine/master/FruitMachineReels/CableHarness_1.jpg" height="240"/> | <img src="https://raw.githubusercontent.com/playfultechnology/arduino-fruitmachine/master/FruitMachineReels/CableHarness_2.jpg"  height="240"/> | <img src="https://raw.githubusercontent.com/playfultechnology/arduino-fruitmachine/master/FruitMachineReels/CableHarness_3.jpg"  height="240"/> |
