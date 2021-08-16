@@ -2,7 +2,7 @@ The reels are perhaps the most iconic part of the fruit machine. They consist of
 A single reel "mech" consists of the motor, drum, lamp holders, and opto-sensor, all mounted into a single assembly with a single harness. It is common for three or four mechs to be placed in a row in the main body of the machine, and sometimes a separate mech may be positioned elsewhere as a "feature reel".
 | | |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/playfultechnology/arduino-fruitmachine/master/FruitMachineReels/ReelMech.jpg" /> | <img src="https://raw.githubusercontent.com/playfultechnology/arduino-fruitmachine/master/FruitMachineReels/ReelMechAssembly.jpg" />
+| <img src="https://raw.githubusercontent.com/playfultechnology/arduino-fruitmachine/master/FruitMachineReels/ReelMech.jpg" height="240"/> | <img src="https://raw.githubusercontent.com/playfultechnology/arduino-fruitmachine/master/FruitMachineReels/ReelMechAssembly.jpg"  height="240"/>
 | Single reel mech |Reel mech assembly |
 
 # Wiring
